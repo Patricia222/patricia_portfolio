@@ -4,7 +4,7 @@ Portfolio of Patricia Sichmanova
 ## Projects 
 ### Visualization of Oslo City Bikes 
 - Description
-- Links
+- [Github Repository](https://github.com/martinelarsen/city-bike-dashboard)
 
 ### Astro Game 
 - Desciption
